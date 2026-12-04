@@ -1,0 +1,3 @@
+- insert:
+    - id: session-move-out
+      name: '@local/dsh-session-move-out'

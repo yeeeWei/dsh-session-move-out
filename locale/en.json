@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Move session out",
+    "description": "Adds “Move session out” to the session row menu: moves the session directory to sessions-trash (no deletion)."
+  }
+}
